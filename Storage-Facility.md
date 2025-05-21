@@ -2,7 +2,7 @@ Used to store item in a colony
 
 Currently lists **ALL** items in the partResourceLibrary
 
-## type: KCHangarFacility
+## type: KCStorageFacility
 
 ## Required parameter in the levelnode
 * maxVolume (double): the volume of the storage facility, determines how many items can be stored.
