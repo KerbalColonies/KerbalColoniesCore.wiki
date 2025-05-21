@@ -4,7 +4,7 @@ Currently lists **ALL** items in the partResourceLibrary
 
 ## type: KCHangarFacility
 
-# Required parameters in the levelnode
+## Required parameters in the levelnode
 * x: x-size of the hangar in meters
 * y: y-size of the hangar in meters
 * z: z-size of the hangar in meters
