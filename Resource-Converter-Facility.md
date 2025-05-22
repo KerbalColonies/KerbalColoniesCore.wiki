@@ -24,6 +24,7 @@ Warning: don't cause a reference circle, e.g. list 1 references itself or list 1
 One of them can be unused but at least one conversionrate **must** be present in a conversionlist.
 
 Example:
+
     KCResourceConversionRate
     {
         name=Ore2LfOx
