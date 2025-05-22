@@ -71,14 +71,3 @@ Example:
             KCLandingZoneSmallFacility = 1
         }
     }
-
-# Kerbal Facilities
-
-Most of the facilities can have/require kerbals to work.
-These facilities have a "maxKerbals" parameter as additional requirement for the level 0 node, it gets passed over to higher level if not defined there.
-The following facilities are kerbal facilities:
-* KCCrewQuarters
-* KCMiningFacility
-* KCProductionFacility
-* KCResourceConverterFacility
-* KCResearchFacility
