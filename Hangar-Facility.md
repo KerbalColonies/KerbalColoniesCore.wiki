@@ -13,4 +13,4 @@ Vessel can be loaded during the flight or from the ksc.
 * z (double): z-size of the hangar in meters
 * capacity (int): how many vessels can be stored
 
-All of these parameters **need** to be present in the level 0 node but may be left empty in higher levels, then the lower level value is used.
+All of these parameters **must** be present in the level 0 node but may be left empty in higher levels, then the lower level value is used.
