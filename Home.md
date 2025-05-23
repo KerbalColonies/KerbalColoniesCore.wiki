@@ -3,3 +3,9 @@
 This wiki mainly contains information about the config files used in the Kerbal Colonies.
 
 As the KC mod is still in early development things might change and are incompatible with previous versions.
+
+
+
+# Modularity
+KC has a focus on modularity, different facilities can easily be created from config files and addon-mods can add their own facility types (currently untested).
+Facility configs can be anywhere in the gamedata folder and any KK group can be used for the facilities, the only limitation is that it must be on kerbin.
