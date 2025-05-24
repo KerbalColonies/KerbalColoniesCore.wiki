@@ -4,6 +4,7 @@ This wiki mainly contains information about the config files used in the Kerbal 
 
 As the KC mod is still in early development things might change and are incompatible with previous versions.
 
+You can a list with nearly all KK mods on [reddit](https://www.reddit.com/r/KerbalSpaceProgram/comments/1cncdvr/list_of_mods_that_add_statics_buildings_to_kerbal/)
 
 
 # Modularity
