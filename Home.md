@@ -9,4 +9,5 @@ You can a list with nearly all KK mods on [reddit](https://www.reddit.com/r/Kerb
 
 # Modularity
 KC has a focus on modularity, different facilities can easily be created from config files and addon-mods can add their own facility types (currently untested).
-Facility configs can be anywhere in the gamedata folder and any KK group can be used for the facilities, the only limitation is that it must be on kerbin.
+Facility configs can be anywhere in the gamedata folder and any KK group can be used for the facilities.
+All KK groups AND statics should have "HomeWorld" as the celestialbody in the config files, KK will then replace that with the actual homeworld during the first start.
