@@ -9,3 +9,6 @@ Currently has a fixed rate.
 * maxScience (double): maximum science points that can be stored in the facility
 
 All of these parameters **need** to be present in the level 0 node but may be left empty in higher levels, then the lower level value is used.
+
+## EC consumption
+The ECperSecond is multiplied with the kerbal count
