@@ -1,7 +1,7 @@
 Generates EC based on the atmosphere density at it's location.<br>
 The ECperSecond parameter is used to calculate the production.
 
-## type: KCStorageFacility
+## type: KCWindturbine
 
 ## Optional parameters in the levelnode
 * Maxproduction (double)
