@@ -17,14 +17,20 @@ A root node must be named "KCFacilityConfig" and may be placed anywhere in the g
 the types are the name of the c# class, KC itself has the following types available:
 * KC_CAB_Facility
 * KCStorageFacility
-* KCCommNetFacility
-* KCHangarFacility
-* KCLaunchpadFacility
 * KCCrewQuarters
+* KCResearchFacility
 * KCMiningFacility
 * KCProductionFacility
 * KCResourceConverterFacility
-* KCResearchFacility
+* KCHangarFacility
+* KCLaunchpadFacility
+* KCCommNetFacility
+* KCGroundstationFacility
+* KCECStorageFacility
+* KCWindturbineFacility
+* KCFuelCellFacility
+* KCFissionReactor
+* KCFusionReactor
 
 ### level node:
 A facility config must have an level node containing nodes with the level as name (referred to as subnodes), level 0 is required and used for creating the facility.
@@ -39,35 +45,61 @@ Parameters:
 * resources: a node containing the required resources  for this level, it has the resouce config name as name (string) and the amount as value (double), see the example below
 * Funds (double): the required funds for this level (if funds are available), can be a decimal number
 * upgradeTime (double): how long it'll take to build/upgrade this level
+* minCABLevel (int): The minimum CAB level, please refer to the CAB page for more information
+* ECperSecond (double): the EC consumption. For most facilities this is a fixed value but not for all, please refer to the facility pages for more information
 
 The level 0 node requires the basegroupName parameter.
 The resources, the funds and the upgradetime have 0 as default value.
 
 Example:
 
-    KCFacilityConfig //the root node
+    KCFacilityConfig
     {
         name = CAB
         displayName = Colony Assembly Building
         type = KC_CAB_Facility
-    
+
         level
         {
             0
             {
                 basegroupName = KC_Base_CAB_T1
-                resources
-                {
-                    RocketParts = 5000 //5000 EL rocketparts are required to create a colony
-                }
+                resources { RocketParts = 10000 }
+            }
+            1
+            {
+                basegroupName = KC_Base_CAB_T2
+                resources { RocketParts = 10000 }
+                upgradeTime = 10000
+
+                upgradeType = withGroupChange
+            }
+            2
+            {
+                basegroupName = KC_Base_CAB_T3
+                resources { RocketParts = 15000 }
+                upgradeTime = 25000
+
+                upgradeType = withGroupChange
+            }
+            3
+            {
+                basegroupName = KC_Base_CAB_T4
+                resources { RocketParts = 20000 }
+                upgradeTime = 50000
+
+                upgradeType = withGroupChange
             }
         }
-    
+
         defaultFacilities
         {
-            KCBarracksFacility = 1
-            KCProductionFacility = 1
-            KCStorageFacility = 1
-            KCLandingZoneSmallFacility = 1
+            KCFuelcellFacility = 1 // 800
+            KCECStorage = 1 // 2000
+            KCBarracksFacility = 1 // 1000
+            KCProductionFacility = 1 // 1500
+            KCSimpleStorageFacility = 1 // 800
+            KCLaunchpadSmallFacility = 1 // 500 + 10000 ore
+            // 6600 rocketparts
         }
     }
