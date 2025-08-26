@@ -7,12 +7,16 @@ These facilities have a "maxKerbals" parameter as additional requirement for the
 ## Optional parameters in the levelnode
 * allowedTraits: **only** allows these traits to be assigned to the facility
 * forbiddenTraits: **forbids** these traits from being assigned to this facility, is used when the allowedTraits is **not** set
-Default: no trait restrictions.
+
+Default: no trait restrictions.<br>
 Traits must be seperated by a ","
 
 The following facilities are kerbal facilities:
 * KCCrewQuarters
+* KCResearchFacility
 * KCMiningFacility
 * KCProductionFacility
 * KCResourceConverterFacility
-* KCResearchFacility
+* KCGroundstationFacility
+* KCFissionReactor
+* KCFusionReactor
