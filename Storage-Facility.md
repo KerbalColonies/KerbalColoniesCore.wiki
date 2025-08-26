@@ -26,24 +26,50 @@ The RangeTypes and RangeFacilities are used in a XOR configuration, so a facilit
 
 E.g.
 
-    0
+    KCFacilityConfig
     {
-        basegroupName = KC_Base_Fuel_T1
-        resources { RocketParts = 200 }
+        name = KCStorageFacility
+        displayName = Electric Storage Facility
+        type = KCStorageFacility
 
-        upgradeTime = 200
-        maxVolume = 250000
+        category = Storage
 
-        resourceWhitelist = RocketParts,Ore
-    }
-    1
-    {
-        basegroupName = KC_Base_Fuel_T2
-        resources { RocketParts = 500 }
+        level
+        {
+            0
+            {
+                basegroupName = KC_Base_Fuel_T1
+                resources { RocketParts = 2000 }
+                upgradeTime = 500
+                minCABLevel = 0
 
-        upgradeTime = 300
-        maxVolume = 500000
-        upgradeType = withGroupChange
+                maxVolume = 500000
 
-        resourceBlacklist = Oxidizer
+                ECperSecond = 50
+            }
+            1
+            {
+                basegroupName = KC_Base_Fuel_T2
+                resources { RocketParts = 1000 }
+                upgradeTime = 800
+                minCABLevel = 1
+
+                maxVolume = 1000000
+                upgradeType = withGroupChange
+
+                ECperSecond = 250
+            }
+            2
+            {
+                basegroupName = KC_Base_Fuel_T3
+                resources { RocketParts = 1200 }
+                upgradeTime = 1000
+                minCABLevel = 2
+
+                maxVolume = 2500000
+                upgradeType = withGroupChange
+
+                ECperSecond = 500
+            }
+        }
     }
