@@ -13,6 +13,10 @@ A root node must be named "KCFacilityConfig" and may be placed anywhere in the g
 * displayName (string): the name of the facility shown to the player ingame, while it's recommended to keep it unique it can be duplicated
 * type (string): the name of the type
 
+### Optional parameters:
+* category (string): changes the "type" that is displayed in the CAB and production facility lists. It is used to show a proper display name there instead of the c# class name and it's also useful to group different facilities together, e.g. all of the commnet/groundstation facilities have the same category.
+* hidden: if this parameter is in the node then this facility won't be visible in the production facility and thus can't be built normally. The value of this parameter does not matter, only if it is there. It was intended to prevent legacy facilities from being built.
+
 ### types:
 the types are the name of the c# class, KC itself has the following types available:
 * KC_CAB_Facility
