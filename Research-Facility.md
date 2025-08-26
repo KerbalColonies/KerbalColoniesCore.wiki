@@ -11,4 +11,4 @@ Currently has a fixed rate.
 All of these parameters **need** to be present in the level 0 node but may be left empty in higher levels, then the lower level value is used.
 
 ## EC consumption
-The ECperSecond is multiplied with the kerbal count
+The ECperSecond is multiplied with the current kerbal count
