@@ -8,6 +8,5 @@ Because all resources are removed anyway you might remove them before the launch
 ## type: KCLaunchpadFacility
 
 Does not have any additional parameters.<br>
-Currently not upgradeable, any nodes above the level 0 node will be ignored.<br>
-Requires a KK launchpad in the basegroup.
+Requires a KK launchpad in each base group.
 A universal spawnpoint might be used for statics that have no spawnpoint.
