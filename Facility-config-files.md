@@ -50,7 +50,13 @@ Parameters:
 * Funds (double): the required funds for this level (if funds are available), can be a decimal number
 * upgradeTime (double): how long it'll take to build/upgrade this level
 * minCABLevel (int): The minimum CAB level, please refer to the CAB page for more information
-* ECperSecond (double): the EC consumption. For most facilities this is a fixed value but not for all, please refer to the facility pages for more information
+* resourceUsage: same as resources but for active usage
+* (deprecated) ~~ECperSecond (double): the EC consumption. For most facilities this is a fixed value but not for all, please refer to the facility pages for more information~~
+* techNodes (string list): list of required tech nodes
+  * description (string): custom description for the tech tree, default "Kerbal Colonies Facility"
+  * manufacturer (string): default "MPW"
+  * author (string): default "AMPW"
+  * iconPath (string): relativ to GameData, default: KC.jpg
 
 The level 0 node requires the basegroupName parameter.
 The resources, the funds and the upgradetime have 0 as default value.
